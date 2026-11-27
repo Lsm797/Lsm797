@@ -30,10 +30,7 @@ Projeto acadêmico em grupo para organizar roteiros, controlar gastos e montar c
 - **Banco de dados** MySQL com 7 tabelas, modelado no MySQL Workbench
 - Requisitos, diagrama de classes (UML) e modelo de negócios (Business Model Canvas)
 
-🔗 [Ver repositório](https://github.com/Lsm797/NOME-DO-REPOSITORIO)
-
-### 🎮 Servidor de Minecraft — Administração de Redes
-Instalação e configuração de um servidor de jogos em Windows, com demonstração prática em seminário e documentação técnica nas normas ABNT.
+🔗 [Ver repositório](https://github.com/Lsm797/Trip-Easy-Project)
 
 ---
 
